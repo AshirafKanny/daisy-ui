@@ -5,11 +5,11 @@ function App() {
         <input id="my-drawer-2" type="checkbox" className="drawer-toggle" />
         <div className="drawer-content flex flex-col">
           {/* Navbar */}
-          <div className="navbar bg-base-100 shadow-sm">
-            <div className="flex-1">
+          <div className="navbar bg-base-100 shadow-sm fixed top-0 left-0 right-0 z-40">
+            <div className="flex-1 max-w-6xl mx-auto w-full">
               <a className="btn btn-ghost text-xl">daisyUI</a>
             </div>
-            <div className="flex-none flex items-center gap-2">
+            <div className="flex-none flex items-center gap-2 max-w-6xl mx-auto w-full justify-end">
               <ul className="menu menu-horizontal px-1">
                 <li><a>Link</a></li>
                 <li>
@@ -29,7 +29,7 @@ function App() {
           </div>
 
           {/* Main Content */}
-          <div className="p-8 space-y-8">
+          <div className="p-8 pt-28 space-y-8">
             {/* KPI Stats */}
             <div className="grid gap-4 md:grid-cols-3">
               <div className="stat bg-base-100 shadow">
